@@ -4,6 +4,7 @@ import './App.css'
 function App() {
 
   let [counter , setCounter] = useState(0) 
+  
 
 
   /* useState(need to give default value) , & useState gives - an array [] in which the first one will be the counter at 0th index and 1st index - it will give Function 
@@ -14,12 +15,19 @@ function App() {
 
 
   const addValue = () => {
-    console.log('Function working', counter);
-
-   /* counter = counter + 1 ; 
+    
+    /* counter = counter + 1 ; 
     setCounter(counter) OR  */ 
-
+    
     setCounter(counter + 1 )
+    console.log('Function working', counter);
+  }
+
+  
+  const removeValue = ()=> {
+    console.log('remove fn working' , counter);
+    setCounter(counter -1 )
+
   }
 
   return (
@@ -29,9 +37,18 @@ function App() {
     
      <h2> Counter : {counter} </h2>
 
-    <button onClick={ addValue }>Increase Count</button>
+    <button onClick={ addValue }>
+      
+      Increase Count
+      
+      </button>
     <br></br>
-    <button>Decrease Count</button>
+
+    <button onClick={removeValue }>
+      
+      Decrease Count
+      
+    </button>
 
      </>
   )
