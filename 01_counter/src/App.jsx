@@ -32,9 +32,9 @@ function App() {
   const removeValue = ()=> {
     
     if(counter <=-5){
-    return 0 
+      return 0 
     }
-     setCounter(counter - 1 ) 
+    setCounter(counter - 1 ) 
     
     console.log('remove fn working' , counter);
 
