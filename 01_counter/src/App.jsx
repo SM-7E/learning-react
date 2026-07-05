@@ -18,15 +18,25 @@ function App() {
     
     /* counter = counter + 1 ; 
     setCounter(counter) OR  */ 
+    if  (counter < 5 ){
+      
+      setCounter(counter + 1 )
+      
+     }
     
-    setCounter(counter + 1 )
+    
     console.log('Function working', counter);
   }
 
   
   const removeValue = ()=> {
+    
+    if(counter <=-5){
+    return 0 
+    }
+     setCounter(counter - 1 ) 
+    
     console.log('remove fn working' , counter);
-    setCounter(counter -1 )
 
   }
 
@@ -36,6 +46,9 @@ function App() {
      <h1> im here guys </h1>
     
      <h2> Counter : {counter} </h2>
+
+     {counter >= 5 && <h2>Limit Reached</h2>}
+     {counter <= -5 && <h2>Lower limit Reached </h2>}
 
     <button onClick={ addValue }>
       
