@@ -34,7 +34,7 @@ function App() {
 
         <button 
         onClick={()=> setColor("blue")}
-        className='outline-none px-4  text-3xl rounded-full px-4 py-2 text-white ' 
+        className='outline-none text-3xl rounded-full px-4 py-2 text-white ' 
         style={{backgroundColor:"blue"}}>
           Blue 
         </button>
