@@ -1,0 +1,18 @@
+import React from 'react'
+import navbar from './Navbar'
+import Navbar from './Navbar'
+import Page1Content from './Page1Content'
+
+function Section1() {
+  return (
+    <div className=' h-screen w-full  '> 
+      
+      <Navbar/>
+      <Page1Content/>
+      
+      </div>
+     
+  )
+}
+
+export default Section1
